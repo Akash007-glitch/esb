@@ -3,11 +3,21 @@ import Link from "next/link";
 
 export default function ComingSoon() {
   return (
-    <main className="relative flex min-h-[100svh] flex-col justify-between overflow-x-hidden bg-[#f7f8eb] px-5 py-5 text-[#163c28] sm:px-8 sm:py-6 md:px-14 md:py-8 lg:px-20 xl:px-24">
-      {/* Subtle warm radial glow behind visuals */}
+    <main className="relative flex min-h-[100svh] flex-col justify-between overflow-x-hidden bg-[#f2f5e7] px-5 py-5 text-[#163c28] sm:px-8 sm:py-6 md:px-14 md:py-8 lg:px-20 xl:px-24">
+      {/* Low-intensity ambient organic light washes */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-1/2 h-[360px] w-[360px] -translate-y-1/2 rounded-full bg-[#e6edd6]/75 blur-3xl sm:h-[480px] sm:w-[480px] lg:h-[560px] lg:w-[560px]"
+        className="pointer-events-none absolute inset-0 overflow-hidden"
+      >
+        <div className="absolute -left-24 -top-24 h-[340px] w-[340px] rounded-full bg-[#d8e6c6]/55 blur-[100px] sm:h-[480px] sm:w-[480px]" />
+        <div className="absolute -right-24 top-1/2 h-[380px] w-[380px] -translate-y-1/2 rounded-full bg-[#dce9cb]/65 blur-[110px] sm:h-[520px] sm:w-[520px] lg:h-[600px] lg:w-[600px]" />
+        <div className="absolute bottom-[-10%] left-1/3 h-[300px] w-[360px] rounded-full bg-white/70 blur-[90px] sm:h-[420px] sm:w-[480px]" />
+      </div>
+
+      {/* Full-viewport low-intensity glassmorphism surface */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[#fafbf3]/45 bg-gradient-to-br from-white/50 via-white/20 to-[#e7eed8]/30 backdrop-blur-xl ring-1 ring-inset ring-white/60"
       />
 
       {/* Navbar */}
@@ -19,10 +29,6 @@ export default function ComingSoon() {
           <span className="text-2xl text-[#5a8a48] sm:text-3xl">✳</span>
           <span>Eastern Estate Developers</span>
         </Link>
-
-        {/* <div className="inline-flex shrink-0 items-center gap-2 rounded-full border border-[#5a8a48]/35 bg-white/80 px-3.5 py-1.5 font-bebas text-sm leading-none tracking-[0.14em] text-[#163c28] shadow-sm backdrop-blur-sm sm:px-4 sm:py-2 sm:text-base">
-
-        </div> */}
       </header>
 
       {/* Hero content + visual collage */}
